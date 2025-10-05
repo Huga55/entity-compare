@@ -1,0 +1,33 @@
+const SEARCH_MAP = {
+  SvgTooltipComponent: "SvgTooltip",
+  SmoothSingleSliderComponent: "SmoothSingleSlider",
+  MaxTagsPlaceholderComponent: "MaxTagsPlaceholder",
+  GraphChartComponent: "GraphChart",
+  ViewBoxComponent: "ViewBox",
+  VertexComponent: "Vertex",
+  VertexRectComponent: "VertexRect",
+  OverlayNumberComponent: "OverlayNumber",
+  EdgesComponent: "Edges",
+  EdgeLineComponent: "EdgeLine",
+  EdgeLabelComponent: "EdgeLabel",
+  SubstrateComponent: "Substrate",
+  AlignedTextComponent: "AlignedText",
+  TextComponent: "Text",
+  LegendContentComponent: "LegendContent",
+  LegendItemComponent: "LegendItem",
+  CustomCursorComponent: "CustomCursor",
+  ChartTooltipComponent: "ChartTooltip",
+  ChartLegendContentComponent: "ChartLegendContent",
+  ChartLegendComponent: "ChartLegend",
+  ChartDotComponent: "ChartDot",
+  CartesianLabelsSubstrateComponent: "CartesianLabelsSubstrate",
+  IViewBoxCoordinates: "ICoordinates",
+  TableFormattingProcessor: "FormattingProcessor",
+  DotComponent: "LinearChartDot",
+  IDot: "ILinearChartDot",
+  // Example:
+  // MigrateOldName: "migrateOldName",
+  // SomeEntity: { searchName: "SomeEntityV1", searchBoth: true },
+};
+
+module.exports = SEARCH_MAP;
